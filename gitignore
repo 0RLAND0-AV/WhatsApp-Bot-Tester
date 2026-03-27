@@ -1,0 +1,18 @@
+# Sesión de WhatsApp (contiene tu cuenta, nunca subir)
+wa_session_*/
+
+# Logs generados automáticamente
+*.log
+
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno (si en el futuro usas .env)
+.env

@@ -1,0 +1,4 @@
+# WhatsApp Bot Tester v5 — Dependencias
+# Instalar con: pip install -r requirements.txt
+
+playwright>=1.40.0
